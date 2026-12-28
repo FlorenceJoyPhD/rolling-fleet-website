@@ -378,10 +378,12 @@ footer{background:var(--night);color:#fff;overflow:hidden;overflow:clip}
 .joel h2,.story h2{color:var(--flag);font-size:clamp(33px,4.2vw,58px)}
 .facts,.plan{display:grid;gap:36px clamp(28px,4vw,64px);margin:clamp(28px,3.4vw,48px) 0 0;padding:0}
 .facts article{border-top:3px solid var(--red);padding-top:20px}
-.facts b{display:block;font:800 clamp(44px,5.4vw,76px)/1 Display,DF,sans-serif;letter-spacing:-.03em;color:var(--red);font-variant-numeric:tabular-nums;white-space:nowrap}
+.facts b{display:block;font:800 clamp(40px,4.6vw,64px)/1 Display,DF,sans-serif;letter-spacing:-.03em;color:var(--red);font-variant-numeric:tabular-nums;white-space:nowrap}
 .facts h3{margin-top:14px;color:var(--flag)}.facts p,.plan p{margin-top:8px}
 .facts a{display:inline-block;margin-top:10px;color:var(--road);font-size:16px;text-underline-offset:4px}
-.meet{display:grid;gap:32px clamp(36px,6vw,96px);align-items:center;margin:var(--gap) 0}
+.meet{display:grid;gap:32px clamp(36px,6vw,96px);align-items:center}
+.joel.first{z-index:2;padding:clamp(20px,3vw,48px) 0 clamp(60px,7vw,104px)}
+.joel .how{margin-top:var(--gap)}
 .meet img{width:min(100%,360px);height:auto;border-radius:5px;border-bottom:5px solid var(--red);box-shadow:0 34px 60px -26px rgba(0,20,80,.5)}
 .plan{list-style:none;counter-reset:n}
 .plan li{counter-increment:n}
