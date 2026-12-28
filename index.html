@@ -6,30 +6,61 @@
 <link rel="icon" href="icon.png">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,600;0,700;0,800;1,800&family=Inter:wght@400;600;700&display=swap">
 <link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
 </head><body>
 <header><div class="wrap"><a class="brand" href="index.html"><img src="name-for-dark.png" width="770" height="105" alt="Rolling Fleet Logistics"></a><small>Maintenance and downtime advice for trucking fleets</small><nav aria-label="Main"><a href="index.html" aria-current=page>Home</a><a href="services.html">Our Services</a><a href="about.html">About Joel</a><a href="contact.html">Contact</a></nav></div></header>
 <main>
 <section class="hero band"><div class="wrap split">
- <div><h1>Less downtime, more profit.</h1>
+ <div class="arrive"><h1>Less downtime, more profit.</h1>
  <p class="lead">We help fleets with 10 to 100 trucks find out why trucks sit, what repairs really cost and what to fix first.</p>
  <a class="btn" href="https://calendar.app.google/2HRVcKpkQiagNzQc9" target="_blank" rel="noopener">Book a free 20-minute call</a></div>
- <img src="truck.jpg" width="1520" height="512" alt="Blue semi truck on a curving road, with rising bars and a globe behind it">
-</div></section>
+ <div class="truck"><img src="truck.jpg" width="1520" height="512" alt="Blue semi truck on a curving road, with rising bars and a globe behind it"></div>
+</div><div class="road"></div></section>
 <section class="band"><div class="wrap">
+ <h2>Why trucks sit</h2>
+ <div class="causes" data-move>
+  <a href="services.html#preventive-maintenance-program-review"><h3>Breakdowns</h3><p>A truck that quits on the road costs you a tow, a repair and maybe the load. We look for the warning signs that got missed.</p><span>Preventive maintenance review</span></a>
+  <a href="services.html#downtime-analysis"><h3>Delays</h3><p>Some trucks are parked waiting on a part, a shop bay or a phone call. We find where the wait really happens.</p><span>Downtime analysis</span></a>
+  <a href="services.html#repair-cost-and-parts-review"><h3>Repeat repairs</h3><p>If the same problem keeps coming back, the cause was never fixed. We trace it so you stop paying for it twice.</p><span>Repair cost and parts review</span></a>
+ </div></div></section>
+<section class="band dark"><div class="wrap">
  <h2>Why downtime matters</h2>
- <div class="facts">
-  <div><b>8.6%</b><h3>Repairs cost more</h3><p>Repair and maintenance costs rose 8.6% in 2025. <a href="https://truckingresearch.org/2026/07/new-atri-report-details-accelerating-costs-and-low-profitability-despite-cuts/">Source: American Transportation Research Institute</a></p></div>
-  <div><b>10,350</b><h3>Small defects stop trucks</h3><p>Inspectors put 10,350 vehicles out of service in a three-day inspection event in 2026. Brake problems were the top vehicle reason. <a href="https://www.fleetowner.com/safety/news/55400720/cvsa-2026-roadcheck-results-show-top-truck-driver-and-eld-violations">Source: FleetOwner</a></p></div>
+ <div class="facts" data-move>
+  <div><b data-count>8.6%</b><h3>Repairs cost more</h3><p>Repair and maintenance costs rose 8.6% in 2025. <a href="https://truckingresearch.org/2026/07/new-atri-report-details-accelerating-costs-and-low-profitability-despite-cuts/">Source: American Transportation Research Institute</a></p></div>
+  <div><b data-count>10,350</b><h3>Small defects stop trucks</h3><p>Inspectors put 10,350 vehicles out of service in a three-day inspection event in 2026. Brake problems were the top vehicle reason. <a href="https://www.fleetowner.com/safety/news/55400720/cvsa-2026-roadcheck-results-show-top-truck-driver-and-eld-violations">Source: FleetOwner</a></p></div>
   <div><b>Under 1%</b><h3>Profit is thin</h3><p>General freight carriers averaged under 1% operating margin in 2025, so every day a truck sits matters. <a href="https://truckingresearch.org/2026/07/new-atri-report-details-accelerating-costs-and-low-profitability-despite-cuts/">Source: American Transportation Research Institute</a></p></div>
  </div></div></section>
+<section class="band pale"><div class="wrap split top">
+ <div><h2>A parked truck still sends you bills</h2>
+ <p>When a truck sits in the yard, most of what it costs you keeps coming.</p>
+ <dl class="bills" data-move>
+  <div><dt>Truck payment</dt><dd>Still due</dd></div>
+  <div><dt>Insurance</dt><dd>Still due</dd></div>
+  <div><dt>Driver</dt><dd>Waiting</dd></div>
+  <div><dt>Load</dt><dd>Late or lost</dd></div>
+  <div class="zero"><dt>Miles billed</dt><dd>0</dd></div>
+ </dl></div>
+ <form class="calc" onsubmit="return false">
+  <h2>What does it cost you?</h2>
+  <label for="trucks">Trucks in your fleet</label>
+  <div class="slide"><input id="trucks" name="trucks" type="range" min="1" max="100" value="10"><output for="trucks">10</output></div>
+  <label for="days">Days each truck is down in a year</label>
+  <div class="slide"><input id="days" name="days" type="range" min="1" max="60" value="6"><output for="days">6</output></div>
+  <label for="revenue">Money one truck brings in per day</label>
+  <div class="slide"><input id="revenue" name="revenue" type="range" min="200" max="3000" step="50" value="1000"><output for="revenue">$1,000</output></div>
+  <p class="result"><output class="total" for="trucks days revenue">$60,000</output> a year in missed revenue</p>
+  <p>Getting back one day per truck would be worth <strong class="oneday">$10,000</strong> in revenue.</p>
+  <p class="note">The starting numbers are made up. Move the sliders to match your fleet.</p>
+ </form>
+</div></section>
 <section class="band blue"><div class="wrap">
  <h2>How it works</h2>
- <ol class="steps">
+ <ol class="steps" data-move>
   <li><h3>We talk, free</h3><p>We talk for 20 minutes. You leave with three numbers to look at.</p></li>
   <li><h3>We review</h3><p>If it makes sense, we review your maintenance operation, records and daily routines.</p></li>
   <li><h3>You get a plan</h3><p>It says what to fix first. Then we check in to measure progress.</p></li>
  </ol></div></section>
-<section class="band"><div class="wrap meet">
+<section class="band"><div class="wrap meet" data-move>
  <img src="joel.jpg" width="720" height="900" alt="Joel Ramirez, smiling, in a white shirt and black tie">
  <div><h2>Meet Joel Ramirez</h2>
  <p>I spent 10 years driving trucks and doing the hands-on maintenance a driver is responsible for. Now I help smaller fleets find out why trucks sit and what to fix first.</p>
@@ -38,7 +69,7 @@
 <section class="band pale"><div class="wrap split top">
  <div><h2>What we can help with</h2><p>Seven services, all aimed at keeping your trucks working and your repair costs down.</p>
  <p><a href="services.html">See what each service covers</a></p></div>
- <ul class="names"><li>Fleet Health Assessment</li><li>Downtime Analysis</li><li>Preventive Maintenance Program Review</li><li>Driver Inspection and Accountability</li><li>Repair Cost and Parts Review</li><li>Records and Process Organization</li><li>Action Plan and Follow-Up</li></ul>
+ <ul class="names" data-move><li>Fleet Health Assessment</li><li>Downtime Analysis</li><li>Preventive Maintenance Program Review</li><li>Driver Inspection and Accountability</li><li>Repair Cost and Parts Review</li><li>Records and Process Organization</li><li>Action Plan and Follow-Up</li></ul>
 </div></section>
 <section class="band dark close"><div class="wrap"><h2>You already have the records. Let's see what they say.</h2><a class="btn" href="https://calendar.app.google/2HRVcKpkQiagNzQc9" target="_blank" rel="noopener">Book a free 20-minute call</a></div></section>
 </main>
